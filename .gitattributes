@@ -1,0 +1,13 @@
+# ????????????
+* text=auto eol=lf
+
+# Windows ???? CRLF
+*.bat  text eol=crlf
+*.cmd  text eol=crlf
+*.vbs  text eol=crlf
+
+# ???
+*.png  binary
+*.jpg  binary
+*.zip  binary
+*.exe  binary
